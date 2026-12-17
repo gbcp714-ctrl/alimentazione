@@ -92,6 +92,55 @@ h1{font-size:25px;margin:2px 0 4px}.sub{font-size:13px;color:var(--muted)}
 .pbar{height:16px;background:#eef0f3;border-radius:99px;overflow:hidden;margin:10px 0 4px;position:relative}.pbar>div{height:100%;border-radius:99px}.pbar .mk{position:absolute;top:0;bottom:0;width:2px;background:#111827;opacity:.5}
 .ptot{font-size:20px;font-weight:800}.post-box{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:12px;padding:10px 12px;margin-top:12px}.post-box ul{margin:6px 0 0;padding-left:18px}.post-box li{margin:4px 0}
 .day.today{outline:3px solid #111827;outline-offset:2px}
+/* Diario alimentare v4 */
+#oggiCard .dr-tabs{margin-top:10px}
+.dr-tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:10px}
+.dr-tabs button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 4px;font-size:14px;font-weight:700;color:var(--text)}
+.dr-tabs button.active{background:#111827;color:#fff}
+.dr-view{display:none}.dr-view.active{display:block}
+.dr-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.dr-head h2{margin:0;font-size:21px}
+#oggiCard button.badge{font-family:inherit;cursor:pointer;border:1px solid transparent;margin-left:0}
+.dr-chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 4px}
+.dr-chip{flex:none;border:1px solid #111827;background:#fff;border-radius:99px;padding:8px 12px;font-size:14px;font-weight:600;font-family:inherit}
+.dr-chip.dr-done{background:#dcfce7;border-color:#16a34a}
+.dr-meal{margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dr-mh{display:flex;justify-content:space-between;align-items:center;background:#fafafa;padding:8px 10px;font-weight:700;font-size:15px;border-bottom:1px solid var(--line)}
+.dr-mh span:last-child{font-weight:600;color:var(--muted);font-size:13px}
+.dr-row{display:flex;align-items:center;gap:10px;padding:8px 10px;border-bottom:1px solid #f0f1f3;font-size:15px}
+.dr-row:last-child{border-bottom:none}
+.dr-row input[type=checkbox]{width:24px;height:24px;accent-color:#16a34a;flex:none;margin:0}
+.dr-row .dr-nm{flex:1;min-width:0}.dr-row .d{display:block;color:var(--muted);font-size:13px;margin-top:1px}
+.dr-row .em{color:var(--muted);font-size:12px;white-space:nowrap;text-align:right}
+.dr-row.on{background:#f0fdf4}.dr-row.opt .dr-nm{font-style:italic}
+.dr-qty{display:flex;gap:3px;flex:none}
+.dr-qty button{border:1px solid var(--line);background:#fff;border-radius:8px;min-width:30px;height:30px;font-size:13px;font-weight:700;font-family:inherit;color:#374151;padding:0 4px}
+.dr-qty button.a{background:#16a34a;border-color:#16a34a;color:#fff}
+.dr-tot{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.dr-kcal{font-size:20px;font-weight:800}
+.dr-mac{display:grid;grid-template-columns:92px 1fr 92px;align-items:center;gap:8px;margin:8px 0;font-size:14px}
+.dr-bar{height:12px;background:#eef0f3;border-radius:99px;overflow:hidden}.dr-bar>div{height:100%;border-radius:99px}
+.dr-mac .v{text-align:right;color:var(--muted);font-size:13px;white-space:nowrap}
+.dr-split{display:flex;height:18px;border-radius:99px;overflow:hidden;margin:10px 0 4px}.dr-split div{height:100%}
+.dr-leg{display:flex;gap:12px;font-size:13px;color:var(--muted);flex-wrap:wrap}.dr-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
+.dr-btn{border:1px solid #111827;background:#111827;color:#fff;border-radius:12px;padding:10px 14px;font-size:15px;font-weight:700;font-family:inherit}
+.dr-btn.dr-sec{background:#fff;color:#111827}
+.dr-btn.danger{background:#fff;color:#b91c1c;border-color:#fecaca}
+.dr-rec{border:1px solid var(--line);border-radius:12px;padding:10px;margin-top:10px}
+.dr-rec h3{margin:0 0 4px;font-size:16px}.dr-rec .dr-acts{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.dr-rec .dr-acts button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;font-size:13px;font-weight:600;font-family:inherit}
+#oggiCard input[type=text]{width:100%;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;font-family:inherit}
+.dr-pick{max-height:none}
+.dr-pick .dr-grp{font-weight:700;font-size:13px;color:var(--muted);margin:8px 0 2px}
+.dr-pick label{display:flex;align-items:center;gap:8px;padding:6px 2px;font-size:15px;border-bottom:1px solid #f0f1f3}
+.dr-pick input{width:22px;height:22px;accent-color:#16a34a}
+.dr-avg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
+.dr-avg div{background:#f9fafb;border:1px solid var(--line);border-radius:10px;padding:7px 3px;text-align:center}
+.dr-avg .v{font-weight:800;font-size:15px}.dr-avg .k{font-size:11px;color:var(--muted)}
+#oggiCard table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}#oggiCard th,#oggiCard td{padding:6px 3px;border-bottom:1px solid var(--line);text-align:right}#oggiCard th:first-child,#oggiCard td:first-child{text-align:left}
+#oggiCard th{color:var(--muted);font-weight:600}
+#oggiCard td .t{font-size:11px;color:var(--muted)}
+#oggiCard textarea{width:100%;height:120px;font-size:12px;font-family:monospace;border:1px solid var(--line);border-radius:10px;padding:6px}
+.dr-msg{font-size:13px;color:#166534;margin-top:6px}
 </style>
 </head>
 <body>
@@ -107,7 +156,12 @@ h1{font-size:25px;margin:2px 0 4px}.sub{font-size:13px;color:var(--muted)}
 
 <main id="piano" class="view active">
 <div class="card hero"><h2>Piano alimentare settimanale</h2><p>Calisthenics lunedì, mercoledì e venerdì. Le seconde scelte sostituiscono la prima scelta: non vanno sommate. Tocca «1ª / 2ª scelta» in ogni pasto per aggiornare il totale.</p></div>
-<section class="card today-card" id="oggiCard"></section>
+<section class="card today-card" id="oggiCard">
+<div class="dr-tabs"><button id="drTOggi" onclick="dr_show('oggi')">Oggi</button><button id="drTRic" onclick="dr_show('ricorrenti')">Pasti ricorrenti</button><button id="drTSto" onclick="dr_show('storico')">Storico</button><main id="drOggi" class="dr-view"></main>
+<main id="drRicorrenti" class="dr-view"></main>
+<main id="drStorico" class="dr-view"></main>
+</div>
+</section>
 <div class="nav"><a href="#lun">Lun</a><a href="#mar">Mar</a><a href="#mer">Mer</a><a href="#gio">Gio</a><a href="#ven">Ven</a><a href="#sab">Sab</a><a href="#dom">Dom</a><a href="#notePiano">Note</a></div>
 <div class="week-settings">
   <h2>Calcolo nutrizionale</h2>
@@ -143,7 +197,7 @@ h1{font-size:25px;margin:2px 0 4px}.sub{font-size:13px;color:var(--muted)}
 <section class="day" id="sab"><h2>Sabato <span class="badge"></span></h2><div class="meta"></div><div class="meals"></div><div class="nutrition-panel" id="nutrition-sab"></div></section>
 <section class="day" id="dom"><h2>Domenica <span class="badge"></span></h2><div class="meta"></div><div class="meals"></div><div class="nutrition-panel" id="nutrition-dom"></div></section>
 <section class="card" id="notePiano"><h2>Note pratiche</h2><div class="small">
-<p><b>Skyr/yogurt:</b> 250 g a colazione tutti i giorni, naturale, con almeno 10 g di proteine per 100 g. Altri 200 g nello spuntino dei giorni ON (oppure come alternativa prima di dormire o nello spuntino OFF).</p>
+<p><b>Skyr/yogurt:</b> 170 g a colazione tutti i giorni, naturale, con almeno 10 g di proteine per 100 g. Altri 200 g nello spuntino dei giorni ON (oppure come alternativa prima di dormire o nello spuntino OFF).</p>
 <p><b>Pasta, riso, patate e patate dolci:</b> pesi a crudo. <b>Uova:</b> 1 uovo ≈ 55 g; <b>albumi:</b> in brick, 100 g ≈ 3 albumi.</p>
 <p><b>Proteine a pranzo:</b> almeno 30–35 g (uova + albumi, tonno, fiocchi di latte o ricotta).</p>
 <p><b>Spuntino dei giorni ON:</b> è lo spuntino post-allenamento ed è incluso nel totale.</p>
@@ -435,8 +489,8 @@ const FOODS = {
 /* Unità per la descrizione: grammi di riferimento per pezzo */
 const UNITS = {uova:[55,'uova','uovo'],noci:[5,'noci','noce'],mandorle:[1.2,'mandorle','mandorla'],macadamia:[2.5,'macadamia','macadamia'],banana:[120,'banane','banana'],evo:[10,'cucchiai EVO','cucchiaio EVO'],verdure:[300,'fondine di verdure','fondina di verdure']};
 const DINNER_OUT = {kcal:800,p:40,c:80,g:35,f:8};
-const BRK_ON  = {items:[['skyr',250],['mirtilli',100],['crunch',60],['noci',20]]};
-const BRK_OFF = {items:[['skyr',250],['mirtilli',100],['crunch',60],['noci',15]]};
+const BRK_ON  = {items:[['skyr',170],['mirtilli',100],['crunch',60]]};
+const BRK_OFF = {items:[['skyr',170],['mirtilli',100],['crunch',60]]};
 const SNACK_ON  = {items:[['skyr',200],['banana',120],['mandorle',15]], note:'Spuntino post-allenamento, incluso nel totale.',
   alt:{items:[['grana',30],['fiocchi',150],['banana',120]]}};
 const SNACK_OFF = {items:[['grana',30],['fiocchi',150],['frutta',150]],
@@ -581,30 +635,188 @@ function renderNutrition(){
   });
 }
 
-/* ===== Oggi: contatore proteine e spuntini post-allenamento ===== */
+/* ===== Oggi: diario alimentare v4 (sostituisce il contatore per pasto) ===== */
 const P_MIN=140,P_MAX=150,DAYKEYS=['dom','lun','mar','mer','gio','ven','sab'];
 function todayInfo(){const now=new Date();let iso,wd;
  try{iso=now.toLocaleDateString('en-CA',{timeZone:'Europe/Zurich'});wd=new Date(iso+'T12:00:00').getDay()}catch(e){iso=now.toISOString().slice(0,10);wd=now.getDay()}
  return {iso,day:DAYKEYS[wd]}}
-function eatenLoad(iso){try{return JSON.parse(localStorage.getItem('eaten_'+iso)||'{}')||{}}catch(e){return {}}}
-function cleanOldEaten(iso){try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k&&k.startsWith('eaten_')&&k!=='eaten_'+iso)localStorage.removeItem(k)}}catch(e){}}
-function toggleEaten(i){const {iso}=todayInfo();const e=eatenLoad(iso);e[i]=!e[i];localStorage.setItem('eaten_'+iso,JSON.stringify(e));renderToday()}
+
+/* ===== Dati alimenti: valori per porzione standard [kcal, P, C, G, fibre] ===== */
+const DR_GROUPS=[
+ ['Colazione',[
+  ['skyr','Skyr / yogurt proteico','1 vasetto',103.7,17,6.3,0.3,0],
+  ['mirtilli','Mirtilli','1 porzione',51,0.9,10.6,0.2,1.5],
+  ['crunch','Familia Nature Crunch','1 porzione',253.8,6,36.6,7.8,6.6]]],
+ ['Pranzo',[
+  ['pasta','Pasta normale','1 porzione',null],
+  ['riso','Riso','1 porzione',422.4,8.9,93.6,1.1,1.2],
+  ['uova','Uova','2 uova',154,13.9,0.3,10.8,0],
+  ['tonno','Tonno al naturale','1 scatoletta piccola (sgocciolato)',87.2,19.9,0,0.8,0],
+  ['verdureP','Verdure','1 porzione',43.5,2,6.5,0.4,3],
+  ['olioP','Olio extravergine di oliva','condimento abbondante',135,0,0,15,0],
+  ['banana','Banane','1 banana',108,1.3,23.6,0.2,3.2],
+  ['avocado','Avocado','½ avocado',110.6,1.1,0.8,10.6,3.8,'opt'],
+  ['paneP','Pane integrale','1 fetta',106.5,4.3,19.2,0.7,3.5]]],
+ ['Spuntini',[
+  ['grana','Grana Padano','1 porzione',119.4,9.9,0,8.7,0],
+  ['noci','Noci','1 porzione',141.8,3.1,1.4,13.5,1.3],
+  ['skyrP','Skyr / yogurt proteico','1 vasetto (pomeriggio)',103.7,17,6.3,0.3,0],
+  ['cottageP','Cottage / fiocchi di latte','1 porzione (pomeriggio)',200,24.8,4.8,9,0],
+  ['mela','Mele','1 mela',78,0.5,17.4,0.5,2.1]]],
+ ['Cena',[
+  ['pollo','Petto di pollo','1 porzione',192.6,44.3,0,1.8,0],
+  ['tacchino','Petto di tacchino','1 porzione',196.2,43.2,0,2.7,0],
+  ['cottageC','Cottage / fiocchi di latte','1 porzione',250,31,6,11.3,0],
+  ['ricotta','Ricotta','1 porzione',244,21.8,6.6,14.4,0],
+  ['salmone','Salmone','1 porzione',401.4,35.8,0,28.6,0],
+  ['patateDolci','Patate dolci','1 porzione',243,4.8,51.3,0.3,9],
+  ['verdureC','Verdure','1 porzione',43.5,2,6.5,0.4,3],
+  ['olioC','Olio extravergine di oliva','condimento abbondante',135,0,0,15,0],
+  ['fruttaC','Altra frutta di stagione','1 porzione',78,0.5,17.4,0.5,2.1],
+  ['paneC','Pane integrale','1 fetta',106.5,4.3,19.2,0.7,3.5],
+  ['fuori','Cena fuori (stima)','stima fissa',800,40,80,35,8,'opt']]],
+ ['Extra',[
+  ['mandorle','Mandorle','10 mandorle',74.9,3.1,0.9,6.3,1.3],
+  ['fondente','Cioccolato fondente >85%','2 quadratini',120,2,4,10,2.4],
+  ['altro','Altro (stima)','stima di esempio',250,10,null,null,null,'opt']]]
+];
+const DR_FOODS={};DR_GROUPS.forEach(([g,items])=>items.forEach(it=>{DR_FOODS[it[0]]={id:it[0],n:it[1],por:it[2],v:it[3]==null?null:it.slice(3,8),grp:g,opt:it[8]==='opt'}}));
+const DR_PASTA={on:[388.3,13.9,77.6,1.3,5.6],off:[282.4,10.1,56.4,1.0,4.1]};
+const DR_TARGET={on:{kcal:[2400,2700],p:[140,150],c:[280,330],g:[60,80],fib:30},off:{kcal:[2200,2400],p:[140,150],c:[230,280],g:[60,75],fib:30}};
+const DR_DEF_REC=[
+ {id:'r1',name:'Colazione solita',items:['skyr','mirtilli','crunch']},
+ {id:'r2',name:'Pranzo allenamento',items:['pasta','uova','verdureP','olioP','banana']},
+ {id:'r3',name:'Pranzo riposo',items:['pasta','uova','verdureP','olioP']},
+ {id:'r4',name:'Spuntino grana e noci',items:['grana','noci']},
+ {id:'r5',name:'Cena pollo',items:['pollo','patateDolci','verdureC','olioC','fruttaC']}];
+/* ===== Stato del diario (chiavi proprie) ===== */
+const DR_K={days:'diario_giorni',rec:'diario_ricorrenti',view:'diario_vista'};
+const dr_load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
+const dr_save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+let drDays=dr_load(DR_K.days,{}), drRec=dr_load(DR_K.rec,null);
+if(!drRec){drRec=DR_DEF_REC;dr_save(DR_K.rec,drRec)}
+const DR_DK=['dom','lun','mar','mer','gio','ven','sab'],DR_DN={lun:'Lunedì',mar:'Martedì',mer:'Mercoledì',gio:'Giovedì',ven:'Venerdì',sab:'Sabato',dom:'Domenica'};
+function dr_isoOf(d){return d.toLocaleDateString('en-CA',{timeZone:'Europe/Zurich'})}
+function dr_todayIso(){return dr_isoOf(new Date())}
+function dr_shift(iso,n){const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)}
+function dr_dk(iso){return DR_DK[new Date(iso+'T12:00:00').getDay()]}
+function dr_dayDefaultOn(iso){return ['lun','mer','ven'].includes(dr_dk(iso))}
+function dr_getDay(iso){if(!drDays[iso])drDays[iso]={on:dr_dayDefaultOn(iso),items:{}};if(drDays[iso].on==null)drDays[iso].on=dr_dayDefaultOn(iso);return drDays[iso]}
+function dr_saveDays(){dr_save(DR_K.days,drDays)}
+function dr_vals(id,on){return id==='pasta'?DR_PASTA[on?'on':'off']:DR_FOODS[id].v}
+function dr_total(iso){const d=dr_getDay(iso);const t=[0,0,0,0,0];let altroOnly=false;
+ Object.entries(d.items).forEach(([id,q])=>{if(!q||!DR_FOODS[id])return;const v=dr_vals(id,d.on);for(let i=0;i<5;i++){if(v[i]==null){altroOnly=true;continue}t[i]+=v[i]*q}});
+ return {t,altroOnly,n:Object.values(d.items).filter(Boolean).length}}
+const dr_f=x=>x==null?'–':(Math.round(x*10)/10).toString().replace('.',',');
+const dr_f0=x=>Math.round(x).toString();
+function dr_fmtDate(iso){const [y,m,dd]=iso.split('-');return `${DR_DN[dr_dk(iso)].slice(0,3)} ${dd}/${m}`}
+
+/* ===== Vista Oggi ===== */
+function dr_renderOggi(){
+ const iso=dr_todayIso(),d=dr_getDay(iso),T=DR_TARGET[d.on?'on':'off'];
+ let h=`<section class="card dr-today-card"><div class="dr-head"><h2>Oggi · ${DR_DN[dr_dk(iso)]}</h2><button class="badge ${d.on?'on':'off'}" onclick="dr_toggleDay()">${d.on?'Allenamento':'Riposo'} ⇄</button></div>
+ <div class="small" style="margin-top:6px">Spunta quello che mangi. Tocca ½ o ×2 per mezza porzione o doppia. Si salva da solo ogni giorno.</div>
+ <div class="small" style="margin-top:10px;font-weight:700;color:#17191f">Pasti ricorrenti</div><div class="dr-chips">`;
+ drRec.forEach(r=>{const all=r.items.length&&r.items.every(id=>d.items[id]);h+=`<button class="dr-chip ${all?'dr-done':''}" onclick="dr_applyRec('${r.id}')">${all?'✓ ':''}${dr_esc(r.name)}</button>`});
+ h+=`</div>`;
+ DR_GROUPS.forEach(([g,items])=>{
+  const gp=items.reduce((a,it)=>a+(d.items[it[0]]||0)*(dr_vals(it[0],d.on)[1]||0),0);
+  h+=`<div class="dr-meal"><div class="dr-mh"><span>${g}</span><span>${dr_f0(gp)} g proteine</span></div>`;
+  items.forEach(it=>{const id=it[0],q=d.items[id]||0,v=dr_vals(id,d.on);const F=DR_FOODS[id];
+   let por=F.por; if(id==='pasta')por=d.on?'1 porzione (giorno di allenamento)':'1 porzione (giorno di riposo)';
+   const qs=q&&q!==1?` · ${q===0.5?'½':q===2?'×2':q+'×'} porzione`:'';
+   h+=`<div class="dr-row ${q?'on':''} ${F.opt?'opt':''}"><input type="checkbox" ${q?'checked':''} onchange="dr_setQ('${id}',this.checked?1:0)" aria-label="${dr_esc(F.n)}"><div class="dr-nm">${dr_esc(F.n)}<span class="d">${por}${qs}</span></div>`+
+    `<div class="dr-qty"><button class="${q===0.5?'a':''}" onclick="dr_setQ('${id}',${q===0.5?0:0.5})">½</button><button class="${q===2?'a':''}" onclick="dr_setQ('${id}',${q===2?0:2})">×2</button></div>`+
+    `<div class="em">${dr_f0(v[1]*(q||1))} g prot.<br>${dr_f0(v[0]*(q||1))} kcal</div></div>`});
+  h+=`</div>`});
+ h+=`<div class="dr-tot" id="drTotBox">${dr_totHtml(iso)}</div></section>`;
+ document.getElementById('drOggi').innerHTML=h;
+}
+function dr_totHtml(iso){
+ const d=dr_getDay(iso),T=DR_TARGET[d.on?'on':'off'],{t,altroOnly}=dr_total(iso);
+ const C={p:'#4f7cff',c:'#e99b2f',g:'#d8b52a',fib:'#48a96b'};
+ const mac=(lbl,val,tg,col)=>{const lo=tg[0],hi=tg[1];const pct=Math.round(val/lo*100);const goal=lo===hi?'≥ '+lo:lo+'–'+hi;
+  const ok=val>=lo&&(lo===hi||val<=hi*1.1);return `<div class="dr-mac"><b>${lbl}</b><div class="dr-bar"><div style="width:${Math.min(100,pct)}%;background:${col}"></div></div><span class="v">${dr_f0(val)} / ${goal} g<br>${pct}%</span></div>`};
+ const kp=4*t[1],kc=4*t[2],kg=9*t[3],ks=kp+kc+kg||1;
+ const pp=Math.round(kp/ks*100),pc=Math.round(kc/ks*100),pg=ks>1?100-pp-pc:0;
+ return `<div class="dr-kcal">≈ ${dr_f0(t[0])} kcal <span class="small">obiettivo ${T.kcal[0]}–${T.kcal[1]} kcal (giorno di ${d.on?'allenamento':'riposo'})</span></div>`
+ +mac('Proteine',t[1],T.p,C.p)+mac('Carboidrati',t[2],T.c,C.c)+mac('Grassi',t[3],T.g,C.g)+mac('Fibre',t[4],[T.fib,T.fib],C.fib)
+ +`<div class="small" style="margin-top:10px">Ripartizione delle kcal</div><div class="dr-split">${ks>1?`<div style="width:${pp}%;background:${C.p}"></div><div style="width:${pc}%;background:${C.c}"></div><div style="width:${pg}%;background:${C.g}"></div>`:''}</div>`
+ +`<div class="dr-leg"><span><i style="background:${C.p}"></i>Proteine ${ks>1?pp:0}%</span><span><i style="background:${C.c}"></i>Carboidrati ${ks>1?pc:0}%</span><span><i style="background:${C.g}"></i>Grassi ${ks>1?pg:0}%</span></div>`
+ +(altroOnly?`<div class="small" style="margin-top:6px">«Altro (stima)» conta solo kcal e proteine.</div>`:'')
+ +`<div class="small" style="margin-top:6px">Percentuali rispetto al valore minimo dell’obiettivo. Valori indicativi.</div>`;
+}
+function dr_setQ(id,q){const d=dr_getDay(dr_todayIso());if(q)d.items[id]=q;else delete d.items[id];dr_saveDays();dr_renderOggi()}
+function dr_toggleDay(){const d=dr_getDay(dr_todayIso());d.on=!d.on;dr_saveDays();dr_renderOggi();dr_renderStorico()}
+function dr_applyRec(rid){const r=drRec.find(x=>x.id===rid);if(!r)return;const d=dr_getDay(dr_todayIso());
+ const all=r.items.length&&r.items.every(id=>d.items[id]);
+ r.items.forEach(id=>{if(all)delete d.items[id];else if(!d.items[id])d.items[id]=1});
+ dr_saveDays();dr_renderOggi()}
+function dr_esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+/* ===== Vista Pasti ricorrenti ===== */
+let drEditing=null; // {id,name,items:Set}
+function dr_renderRic(){
+ let h=`<section class="card"><h2 style="margin:0 0 4px">Pasti ricorrenti</h2><div class="small">Un tocco su un pasto ricorrente, nella schermata Oggi, spunta tutti i suoi alimenti. Toccalo di nuovo per toglierli.</div>`;
+ drRec.forEach(r=>{h+=`<div class="dr-rec"><h3>${dr_esc(r.name)}</h3><div class="small">${r.items.map(id=>dr_esc(DR_FOODS[id]?DR_FOODS[id].n+(DR_FOODS[id].por.startsWith('2 uova')?' (2 uova)':''):id)).join(' · ')}</div>
+  <div class="dr-acts"><button onclick="dr_editRec('${r.id}')">Modifica</button><button onclick="dr_delRec('${r.id}')">Elimina</button></div></div>`});
+ if(!drRec.length)h+=`<div class="small" style="margin-top:8px">Nessun pasto ricorrente.</div>`;
+ if(!drEditing)h+=`<div style="margin-top:12px"><button class="dr-btn" onclick="dr_editRec(null)">+ Nuovo pasto ricorrente</button></div>`;
+ h+=`</section>`;
+ if(drEditing){
+  h+=`<section class="card" id="drEditor"><h2 style="margin:0 0 8px">${drEditing.id?'Modifica pasto':'Nuovo pasto ricorrente'}</h2>
+  <input type="text" id="drRecName" placeholder="Nome, es. Pranzo con tonno" value="${dr_esc(drEditing.name)}" oninput="drEditing.name=this.value">
+  <div class="dr-pick">`;
+  DR_GROUPS.forEach(([g,items])=>{h+=`<div class="dr-grp">${g}</div>`;items.forEach(it=>{h+=`<label><input type="checkbox" ${drEditing.items.has(it[0])?'checked':''} onchange="dr_togglePick('${it[0]}',this.checked)">${dr_esc(it[1])} <span class="small">· ${dr_esc(it[2])}</span></label>`})});
+  h+=`</div><div style="display:flex;gap:8px;margin-top:12px"><button class="dr-btn" onclick="dr_saveRec()">Salva</button><button class="dr-btn dr-sec" onclick="drEditing=null;dr_renderRic()">Annulla</button></div></section>`;
+ }
+ document.getElementById('drRicorrenti').innerHTML=h;
+}
+function dr_editRec(id){const r=id?drRec.find(x=>x.id===id):null;drEditing={id:r?r.id:null,name:r?r.name:'',items:new Set(r?r.items:[])};dr_renderRic();document.getElementById('drEditor').scrollIntoView({behavior:'smooth'})}
+function dr_togglePick(id,on){on?drEditing.items.add(id):drEditing.items.delete(id)}
+function dr_saveRec(){const name=drEditing.name.trim();if(!name){alert('Scrivi un nome per il pasto.');return}if(!drEditing.items.size){alert('Scegli almeno un alimento.');return}
+ const items=[...drEditing.items];
+ if(drEditing.id){const r=drRec.find(x=>x.id===drEditing.id);r.name=name;r.items=items}else drRec.push({id:'r'+Date.now(),name,items});
+ dr_save(DR_K.rec,drRec);drEditing=null;dr_renderRic();dr_renderOggi()}
+function dr_delRec(id){const r=drRec.find(x=>x.id===id);if(!confirm('Eliminare «'+r.name+'»?'))return;drRec=drRec.filter(x=>x.id!==id);dr_save(DR_K.rec,drRec);dr_renderRic();dr_renderOggi()}
+
+/* ===== Vista Storico ===== */
+let drStoN=14;
+function dr_renderStorico(){
+ const today=dr_todayIso();const rows=[];
+ for(let i=0;i<drStoN;i++){const iso=dr_shift(today,-i);const d=drDays[iso];if(!d)continue;const {t,n}=dr_total(iso);if(!n&&i>0)continue;rows.push({iso,on:d.on,t,n})}
+ const withData=rows.filter(r=>r.n);
+ const avg=withData.length?withData.reduce((a,r)=>a.map((x,i)=>x+r.t[i]),[0,0,0,0,0]).map(x=>x/withData.length):[0,0,0,0,0];
+ let h=`<section class="card"><div class="dr-head"><h2 style="margin:0">Storico</h2><span style="margin-left:auto"><button class="dr-chip ${drStoN===7?'dr-done':''}" onclick="drStoN=7;dr_renderStorico()">7 giorni</button> <button class="dr-chip ${drStoN===14?'dr-done':''}" onclick="drStoN=14;dr_renderStorico()">14 giorni</button></span></div>
+ <div class="small">Ogni giorno si salva da solo. Media sui giorni compilati: ${withData.length}.</div>
+ <div class="dr-avg"><div><div class="v">${dr_f0(avg[0])}</div><div class="k">kcal</div></div><div><div class="v">${dr_f0(avg[1])} g</div><div class="k">proteine</div></div><div><div class="v">${dr_f0(avg[2])} g</div><div class="k">carboidr.</div></div><div><div class="v">${dr_f0(avg[3])} g</div><div class="k">grassi</div></div><div><div class="v">${dr_f0(avg[4])} g</div><div class="k">fibre</div></div></div>
+ <table><thead><tr><th>Giorno</th><th>kcal</th><th>P</th><th>C</th><th>G</th><th>Fibre</th></tr></thead><tbody>`;
+ rows.forEach(r=>{h+=`<tr><td>${dr_fmtDate(r.iso)}<div class="t">${r.on?'Allenamento':'Riposo'}${r.iso===today?' · oggi':''}</div></td>${r.n?`<td>${dr_f0(r.t[0])}</td><td>${dr_f0(r.t[1])}</td><td>${dr_f0(r.t[2])}</td><td>${dr_f0(r.t[3])}</td><td>${dr_f0(r.t[4])}</td>`:'<td colspan="5" class="t">non compilato</td>'}</tr>`});
+ if(!rows.length)h+=`<tr><td colspan="6" class="t">Ancora nessun giorno salvato.</td></tr>`;
+ h+=`</tbody></table>
+ <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="dr-btn dr-sec" onclick="dr_copyCsv()">Copia dati (CSV)</button><button class="dr-btn dr-sec" onclick="dr_downloadCsv()">Scarica CSV</button></div><div id="drCsvBox"></div></section>`;
+ document.getElementById('drStorico').innerHTML=h;
+}
+function dr_csv(){const today=dr_todayIso();const lines=['data;tipo giorno;kcal;proteine g;carboidrati g;grassi g;fibre g;alimenti'];
+ Object.keys(drDays).sort().forEach(iso=>{const {t,n}=dr_total(iso);if(!n&&iso!==today)return;const d=drDays[iso];
+  const items=Object.entries(d.items).filter(x=>x[1]).map(([id,q])=>(DR_FOODS[id]?DR_FOODS[id].n:id)+(q!==1?' x'+String(q).replace('.',','):'')).join(', ');
+  lines.push([iso,d.on?'allenamento':'riposo',dr_f0(t[0]),dr_f0(t[1]),dr_f0(t[2]),dr_f0(t[3]),dr_f0(t[4]),'"'+items.replace(/"/g,'')+'"'].join(';'))});
+ return lines.join('\n')}
+async function dr_copyCsv(){const c=dr_csv();let ok=false;try{await navigator.clipboard.writeText(c);ok=true}catch(e){}
+ document.getElementById('drCsvBox').innerHTML=(ok?'<div class="dr-msg">Dati copiati.</div>':'<div class="small" style="margin-top:6px">Copia il testo qui sotto:</div>')+`<textarea readonly>${dr_esc(c)}</textarea>`}
+function dr_downloadCsv(){const b=new Blob(['\ufeff'+dr_csv()],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='diario-alimentare.csv';a.click()}
+
+/* ===== Navigazione ===== */
+function dr_show(v){[['oggi','drOggi'],['ricorrenti','drRicorrenti'],['storico','drStorico']].forEach(([x,id])=>document.getElementById(id).classList.toggle('active',x===v));
+ document.getElementById('drTOggi').classList.toggle('active',v==='oggi');document.getElementById('drTRic').classList.toggle('active',v==='ricorrenti');document.getElementById('drTSto').classList.toggle('active',v==='storico');
+ dr_save(DR_K.view,v);window.scrollTo(0,0)}
+dr_renderOggi();dr_renderRic();dr_renderStorico();dr_show(dr_load(DR_K.view,'oggi'));
+
 function renderToday(){
- const {iso,day}=todayInfo();cleanOldEaten(iso);const d=PLAN[day];const el=document.getElementById('oggiCard');if(!el)return;
- const rows=dayRows(day,selectedExtra,variableDinner,choices);const e=eatenLoad(iso);
- let p=0,k=0;rows.forEach((r,i)=>{if(e[i]){p+=r.p;k+=r.kcal}});
- const full=sumMacros(rows);
- const col=p>=P_MIN?'#16a34a':(p>=P_MIN*0.75?'#f59e0b':'#ef4444');
- const pct=Math.min(100,p/P_MAX*100),mk=P_MIN/P_MAX*100;
- const msg=p>P_MAX?'Sopra l’obiettivo: va bene, nessun problema.':p>=P_MIN?'Obiettivo raggiunto ✅':`Mancano ${fmt(P_MIN-p)} g per arrivare a ${P_MIN} g.`;
- const names={lun:'Lunedì',mar:'Martedì',mer:'Mercoledì',gio:'Giovedì',ven:'Venerdì',sab:'Sabato',dom:'Domenica'};
- el.innerHTML=`<div class="today-head"><h2>Oggi · ${names[day]}</h2><span class="badge ${d.on?'on':'off'}">${d.on?'Allenamento':'Riposo'}</span></div>
-  <div class="small" style="margin:4px 0 8px">Spunta i pasti che hai mangiato. Si azzera da solo domani.</div>
-  ${rows.map((r,i)=>`<label class="eat-row"><input type="checkbox" ${e[i]?'checked':''} onchange="toggleEaten(${i})"><span>${r.name}</span><span class="em">${fmt(r.p)} g · ${fmt(r.kcal)} kcal</span></label>`).join('')}
-  <div class="pbar"><div style="width:${pct}%;background:${col}"></div><span class="mk" style="left:${mk}%"></span></div>
-  <div><span class="ptot" style="color:${col}">${fmt(p)} g proteine</span> <span class="small">su ${P_MIN}–${P_MAX} g · ${fmt(k)} kcal su ≈${fmt(full.kcal)}</span></div>
-  <div class="small">${msg}</div>`;
- document.querySelectorAll('.day').forEach(s=>s.classList.toggle('today',s.id===day));}
+ dr_renderOggi();dr_renderStorico();
+ const {day}=todayInfo();
+ document.querySelectorAll('.day').forEach(s=>s.classList.toggle('today',s.id===day));
+}
 showView('piano');
 renderCustom();updateOnlyMissingButton();applyOnlyMissing();updateNutrients();renderPlan();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderToday()});
