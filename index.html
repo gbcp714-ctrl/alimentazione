@@ -807,7 +807,7 @@ async function dr_copyCsv(){const c=dr_csv();let ok=false;try{await navigator.cl
 function dr_downloadCsv(){const b=new Blob(['\ufeff'+dr_csv()],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='diario-alimentare.csv';a.click()}
 
 /* ===== Navigazione ===== */
-function dr_show(v){[['oggi','drOggi'],['ricorrenti','drRicorrenti'],['storico','drStorico']].forEach(([x,id])=>document.getElementById(id).classList.toggle('active',x===v));
+function dr_show(v){dr_renderOggi();dr_renderRic();dr_renderStorico();[['oggi','drOggi'],['ricorrenti','drRicorrenti'],['storico','drStorico']].forEach(([x,id])=>document.getElementById(id).classList.toggle('active',x===v));
  document.getElementById('drTOggi').classList.toggle('active',v==='oggi');document.getElementById('drTRic').classList.toggle('active',v==='ricorrenti');document.getElementById('drTSto').classList.toggle('active',v==='storico');
  dr_save(DR_K.view,v);window.scrollTo(0,0)}
 dr_renderOggi();dr_renderRic();dr_renderStorico();dr_show(dr_load(DR_K.view,'oggi'));
